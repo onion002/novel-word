@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white font-sans text-sm;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+  }
+}
+
+.cursor-blink {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.word-shadow {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+}
+
+.word-button {
+  @apply px-3 py-1 text-xs hover:bg-gray-200 rounded transition-colors duration-150;
+}
+
+.word-tab {
+  @apply px-4 py-2 text-sm border-b-2 border-transparent hover:bg-gray-200 transition-colors duration-150;
+}
+
+.word-tab.active {
+  @apply border-blue-600 text-blue-600 bg-white;
+}
